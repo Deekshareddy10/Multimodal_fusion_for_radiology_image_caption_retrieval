@@ -1,0 +1,26 @@
+{
+  "model": "Cross-Modal Attention (Part 1)",
+  "config": {
+    "n_train": 12000,
+    "n_val": 1000,
+    "n_test": 800,
+    "batch_size": 32,
+    "epochs": 10,
+    "lr": 0.0003,
+    "embed_dim": 256,
+    "hidden_dim": 512,
+    "max_length": 64
+  },
+  "results": {
+    "i2t": {
+      "R@1": 0.75,
+      "R@5": 4.75,
+      "R@10": 10.25
+    },
+    "t2i": {
+      "R@1": 1.125,
+      "R@5": 5.25,
+      "R@10": 11.0
+    }
+  }
+}

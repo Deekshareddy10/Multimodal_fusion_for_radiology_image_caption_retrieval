@@ -1,0 +1,27 @@
+{
+  "model": "Contrastive Learning (Part 2)",
+  "config": {
+    "n_train": 12000,
+    "n_val": 1000,
+    "n_test": 800,
+    "batch_size": 32,
+    "epochs": 8,
+    "lr": 0.0002,
+    "embed_dim": 256,
+    "hidden_dim": 512,
+    "max_length": 64,
+    "init_temperature": 0.1
+  },
+  "results": {
+    "i2t": {
+      "R@1": 7.000000000000001,
+      "R@5": 23.75,
+      "R@10": 37.875
+    },
+    "t2i": {
+      "R@1": 6.0,
+      "R@5": 22.125,
+      "R@10": 34.0
+    }
+  }
+}
